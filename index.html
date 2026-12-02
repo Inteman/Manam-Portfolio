@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Intesher Alam Manam — Olympiad Competitor & STEM Educator</title>
-  <meta name="description" content="International olympiad competitor and founder, building free STEM education for Bengali-speaking students and led a 50,000+ member math community.">
+  <meta name="description" content="Mathematics Olympiad competitor, student leader and founder building free STEM education for Bengali-speaking students.">
   <meta name="theme-color" content="#08070f">
   <meta property="og:title" content="Intesher Alam Manam">
   <meta property="og:description" content="Olympiad competitor, founder of Pihatch, President of the Josephite Math Club.">
@@ -13,6 +13,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+<style>
+      .evidence-index{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 32px}
+      .evidence-index a,.source-link{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--accent);font-size:14px;line-height:1.5}
+      .source-link{align-self:flex-start;margin-top:14px;text-decoration:underline;text-underline-offset:3px}
+      .evidence-heading{font:600 26px/1.3 var(--serif);margin:36px 0 16px}
+      .evidence-note,.stats-note{color:var(--muted);font-size:14px;margin-bottom:18px}
+      .stats-note{width:min(var(--max),calc(100% - 40px));margin:12px auto 0;text-align:center}
+      .evidence-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+      .evidence-photos img{width:100%;height:260px;object-fit:contain;background:var(--bg2)}
+      .evidence-photos figcaption{padding:14px;font-size:14px}
+      .evidence-photos figcaption a{color:var(--accent);text-decoration:underline}
+      a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+      .reveal{opacity:1;transform:none}
+      @media(max-width:1050px){.menu-btn{display:grid}.links{position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;display:none}.links.open{display:flex}}
+      @media(max-width:600px){.evidence-photos{grid-template-columns:1fr}.evidence-photos img{height:220px}}
+      </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -53,7 +69,7 @@
         <p class="eyebrow mono"><span class="dot"></span> Dhaka, Bangladesh</p>
         <h1>Intesher<br>Alam <em>Manam</em></h1>
         <p class="tagline">I build free STEM education for Bengali-speaking students.</p>
-        <p class="lead">International olympiad competitor and founder, led a 50,000+ member math community and turning hard problems into lessons anyone can learn from.</p>
+        <p class="lead">I compete in mathematics Olympiads, lead student initiatives, and create learning resources that make challenging mathematics more accessible.</p>
         <div class="chips">
           <span>Mathematics Olympiad</span>
           <span>STEM Education</span>
@@ -61,7 +77,7 @@
           <span>Founder</span>
         </div>
         <div class="cta">
-          <a class="btn primary" href="#honors">See the work</a>
+          <a class="btn primary" href="#evidence">View supporting evidence</a>
           <a class="btn ghost" href="#contact">Get in touch</a>
           <a class="btn ghost resume" href="resume.pdf" target="_blank" rel="noopener">View resume ↗</a>
         </div>
@@ -77,18 +93,20 @@
     </section>
 
     <!-- STATS -->
-    <section class="stats" aria-label="Impact in numbers">
+    <section class="stats" aria-label="Applicant-reported impact in numbers">
       <div class="stat"><b data-count="50000" data-suffix="+">50,000+</b><span>Club members</span></div>
       <div class="stat"><b data-count="2000" data-suffix="+">2,000+</b><span>Contest participants</span></div>
       <div class="stat"><b data-count="10000" data-suffix="+">10,000+</b><span>Forum members</span></div>
       <div class="stat"><b data-count="28" data-suffix="">28</b><span>Academic experts led</span></div>
     </section>
 
+    <p class="stats-note">Impact figures are applicant-reported.</p>
+
     <!-- HONORS -->
     <section class="section" id="honors">
       <div class="head reveal">
         <span class="num mono">01</span>
-        <h2>International honors</h2>
+        <h2>Academic honors</h2>
         <p>Representing Bangladesh on national and world stages.</p>
       </div>
 
@@ -100,7 +118,7 @@
           <div class="body">
             <p class="meta mono">Qatar · 2024</p>
             <h3>Bronze Medalist, WMTC</h3>
-            <p>World Mathematics Team Championship. Represented Bangladesh against top teams from around the world.</p>
+            <p>World Mathematics Team Championship. Represented Bangladesh against top teams from around the world.</p><a class="source-link" href="https://www.thedailystar.net/campus/noticeboard/news/bangladesh-wins-six-gold-medals-world-mathematics-team-championship-2024-3776066" target="_blank" rel="noopener noreferrer">Newspaper coverage <span aria-hidden="true">↗</span></a><a class="source-link" href="https://www.facebook.com/BanglarMath/posts/pfbid02KifSgakesVDQAh88QUHfDD82bxQame2YPw83TmNbEGM8meZ5ykoKW2wPYD881n1" target="_blank" rel="noopener noreferrer">Team results <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
@@ -143,79 +161,50 @@
 
     <!-- EVIDENCE & MEDIA -->
     <section class="section" id="evidence">
-      <div class="head reveal">
+      <div class="head">
         <span class="num mono">02</span>
         <h2>Evidence &amp; media coverage</h2>
-        <p>Original posts, event documentation and independent reporting related to my Olympiad achievements.</p>
+        <p>Original sources and event photographs accompanying my academic and extracurricular activities.</p>
       </div>
+      <div class="evidence-index" aria-label="Evidence navigation">
+        <a href="#competition-evidence">Competition results</a><a href="#leadership-evidence">Leadership documentation</a><a href="#photo-evidence">Photographs</a><a href="#social-evidence">Additional posts and video</a>
+      </div>
+      <h3 class="evidence-heading" id="competition-evidence">Competition results and press coverage</h3>
       <div class="honors">
-        <article class="card text reveal">
-          <p class="meta mono">BANGLAR MATH · WMTC 2024</p>
-          <h3><a href="https://www.facebook.com/BanglarMath/posts/pfbid02KifSgakesVDQAh88QUHfDD82bxQame2YPw83TmNbEGM8meZ5ykoKW2wPYD881n1" target="_blank" rel="noopener noreferrer">Banglar Math WMTC 2024 team-results post (screenshot supplied)</a></h3>
-          <p>Banglar Math’s published WMTC 2024 results post. The supplied screenshot shows the post’s medal summary and Bangladesh team participation figures.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 01</p>
-          <h3><a href="https://www.facebook.com/reel/1791273202072219" target="_blank" rel="noopener noreferrer">Facebook reel</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 02</p>
-          <h3><a href="https://www.facebook.com/share/p/1cCe1Dpy8h/" target="_blank" rel="noopener noreferrer">Facebook post 2</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 03</p>
-          <h3><a href="https://www.facebook.com/share/p/19rCGnRagE/" target="_blank" rel="noopener noreferrer">Facebook post 3</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 04</p>
-          <h3><a href="https://www.facebook.com/share/p/1CQJFvgXK4/" target="_blank" rel="noopener noreferrer">Facebook post 4</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 05</p>
-          <h3><a href="https://www.facebook.com/share/p/1JBuDFsUhA/" target="_blank" rel="noopener noreferrer">Facebook post 5</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 06</p>
-          <h3><a href="https://www.facebook.com/share/p/1J3h3BQRnQ/" target="_blank" rel="noopener noreferrer">Facebook post 6</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 07</p>
-          <h3><a href="https://www.facebook.com/share/p/1EfbZgDK32/" target="_blank" rel="noopener noreferrer">Facebook post 7</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 08</p>
-          <h3><a href="https://www.facebook.com/share/p/1JiMePEh1f/" target="_blank" rel="noopener noreferrer">Facebook post 8</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 09</p>
-          <h3><a href="https://www.facebook.com/share/p/1JKSzxFWc3/" target="_blank" rel="noopener noreferrer">Facebook post 9</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">SOURCE LINK · 10</p>
-          <h3><a href="https://www.facebook.com/share/1Czz7jZ1Pt/" target="_blank" rel="noopener noreferrer">Facebook post 10</a></h3>
-          <p>Original Facebook source shared for supporting documentation of my mathematics Olympiad journey and related activities.</p>
-        </article>
-        <article class="card text reveal">
-          <p class="meta mono">THE DAILY STAR · 14 DECEMBER 2024</p>
-          <h3><a href="https://www.thedailystar.net/campus/noticeboard/news/bangladesh-wins-six-gold-medals-world-mathematics-team-championship-2024-3776066" target="_blank" rel="noopener noreferrer">The Daily Star: Bangladesh wins six gold medals at WMTC 2024</a></h3>
-          <p>Independent newspaper coverage of Bangladesh’s WMTC 2024 results, including the advanced-category bronze medal listing.</p>
-        </article>
+        <article class="card text evidence-card" id="wmtc-press"><p class="meta mono">INDEPENDENT PRESS · 2024</p><h3>The Daily Star — WMTC 2024</h3><p>Newspaper coverage of the Bangladesh delegation’s medal results at the World Mathematics Team Championship.</p><a class="source-link" href="https://www.thedailystar.net/campus/noticeboard/news/bangladesh-wins-six-gold-medals-world-mathematics-team-championship-2024-3776066" target="_blank" rel="noopener noreferrer">Read newspaper report <span aria-hidden="true">↗</span></a></article>
+        <article class="card text evidence-card" id="wmtc-results"><p class="meta mono">TEAM RESULTS · 2024</p><h3>Banglar Math — WMTC team results</h3><p>Original team-results post shared as supporting documentation for the competition.</p><a class="source-link" href="https://www.facebook.com/BanglarMath/posts/pfbid02KifSgakesVDQAh88QUHfDD82bxQame2YPw83TmNbEGM8meZ5ykoKW2wPYD881n1" target="_blank" rel="noopener noreferrer">Open team-results post <span aria-hidden="true">↗</span></a></article>
+      </div>
+      <h3 class="evidence-heading" id="leadership-evidence">Leadership documentation</h3>
+      <div class="honors">
+        <article class="card text evidence-card" id="math-mania"><p class="meta mono">EVENT LISTING · 2025</p><h3>7th Josephite Math Mania</h3><p>The event registration listing identifies Intesher Alam Manam as President of Josephite Math Club and describes the competition activities.</p><a class="source-link" href="https://tickify.live/event/7th-josephite-math-mania-2025/" target="_blank" rel="noopener noreferrer">View event listing <span aria-hidden="true">↗</span></a></article>
+      </div>
+      <h3 class="evidence-heading" id="photo-evidence">Photographic documentation</h3>
+      <div class="evidence-photos">
+        <figure class="card"><a href="images/wmtc.jpg" target="_blank" rel="noopener"><img src="images/wmtc.jpg" alt="WMTC 2024" loading="lazy"></a><figcaption>WMTC 2024 · <a href="images/wmtc.jpg" target="_blank" rel="noopener">Full image ↗</a></figcaption></figure>
+<figure class="card"><a href="images/bdmo.jpg" target="_blank" rel="noopener"><img src="images/bdmo.jpg" alt="Bangladesh Mathematical Olympiad" loading="lazy"></a><figcaption>Bangladesh Mathematical Olympiad · <a href="images/bdmo.jpg" target="_blank" rel="noopener">Full image ↗</a></figcaption></figure>
+<figure class="card"><a href="images/wymo.jpg" target="_blank" rel="noopener"><img src="images/wymo.jpg" alt="World Young Mathematicians Olympiad 2024" loading="lazy"></a><figcaption>World Young Mathematicians Olympiad 2024 · <a href="images/wymo.jpg" target="_blank" rel="noopener">Full image ↗</a></figcaption></figure>
+<figure class="card"><a href="images/president.png" target="_blank" rel="noopener"><img src="images/president.png" alt="Josephite Math Club presidency" loading="lazy"></a><figcaption>Josephite Math Club presidency · <a href="images/president.png" target="_blank" rel="noopener">Full image ↗</a></figcaption></figure>
+      </div>
+      <h3 class="evidence-heading" id="social-evidence">Additional original posts and video</h3>
+      <p class="evidence-note">These original social media links are supplied by the applicant. Facebook may require sign-in or have audience restrictions. Individual post contents have not been independently confirmed here.</p>
+      <div class="honors">
+        <article class="card text evidence-card" id="source-1"><p class="meta mono">VIDEO · FACEBOOK</p><h3>Original video reel</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/reel/1791273202072219" target="_blank" rel="noopener noreferrer">Watch original reel <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-2"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 2</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1cCe1Dpy8h/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-3"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 3</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/19rCGnRagE/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-4"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 4</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1CQJFvgXK4/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-5"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 5</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1JBuDFsUhA/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-6"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 6</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1J3h3BQRnQ/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-7"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 7</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1EfbZgDK32/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-8"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 8</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1JiMePEh1f/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-9"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 9</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/p/1JKSzxFWc3/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
+<article class="card text evidence-card" id="source-10"><p class="meta mono">SOCIAL MEDIA · FACEBOOK</p><h3>Original shared post 10</h3><p>Applicant-supplied supporting source.</p><a class="source-link" href="https://www.facebook.com/share/1Czz7jZ1Pt/" target="_blank" rel="noopener noreferrer">Open original post <span aria-hidden="true">↗</span></a></article>
       </div>
     </section>
 
     <!-- LEADERSHIP -->
     <section class="section" id="leadership">
       <div class="head reveal">
-        <span class="num mono">02</span>
+        <span class="num mono">03</span>
         <h2>Leadership &amp; community</h2>
       </div>
 
@@ -223,7 +212,7 @@
         <div class="role reveal">
           <p class="meta mono">2025 – 2026</p>
           <h3>President of the <em>Josephite Math Club</em></h3>
-          <p>St. Joseph Higher Secondary School.</p>
+          <p>St. Joseph Higher Secondary School.</p><a class="source-link" href="https://tickify.live/event/7th-josephite-math-mania-2025/" target="_blank" rel="noopener noreferrer">2025 competition listing <span aria-hidden="true">↗</span></a>
         </div>
 
         <ul class="rows">
@@ -250,7 +239,7 @@
     <!-- WORK -->
     <section class="section" id="work">
       <div class="head reveal">
-        <span class="num mono">03</span>
+        <span class="num mono">04</span>
         <h2>Ed-tech &amp; academic work</h2>
         <p>Teaching, writing and building in Bengali.</p>
       </div>
@@ -297,7 +286,7 @@
     <!-- EDUCATION -->
     <section class="section" id="education">
       <div class="head reveal">
-        <span class="num mono">04</span>
+        <span class="num mono">05</span>
         <h2>Education &amp; beyond</h2>
       </div>
       <div class="honors">
@@ -317,7 +306,7 @@
     <!-- SKILLS -->
     <section class="section" id="skills">
       <div class="head reveal">
-        <span class="num mono">05</span>
+        <span class="num mono">06</span>
         <h2>Skills</h2>
       </div>
 
@@ -352,7 +341,7 @@
     <!-- CONTACT -->
     <section class="section contact" id="contact">
       <div class="head reveal">
-        <span class="num mono">06</span>
+        <span class="num mono">07</span>
         <h2>Let’s connect</h2>
         <p>Sponsorships, collaborations, olympiad prep or a good problem. Send a message.</p>
       </div>
