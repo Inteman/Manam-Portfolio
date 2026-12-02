@@ -1,6 +1,6 @@
 # Olympiad Problem Bank API
 
-An AI-assisted educational backend starter for bilingual mathematics practice. Designed as a potential future integration with Pihatch; not currently integrated or deployed. The owner should review, modify and understand the implementation before claiming it as personal work.
+An AI-assisted educational backend starter for bilingual mathematics practice. Designed as a potential future integration with Pihatch; not currently integrated. A public static practice demo is available; the Python API itself is not deployed. The owner should review, modify and understand the implementation before claiming it as personal work.
 
 ## Quick start (Python 3.10+)
 
@@ -59,3 +59,9 @@ The seed contains eight AI-generated illustrative practice questions; they are n
 - Add solution checking, tests for edge cases and CI.
 - Document personal contributions and technical decisions.
 - Evaluate recommendations with consenting learners before claiming educational impact.
+
+## Browser demo
+
+https://inteman.github.io/Manam-Portfolio/projects/olympiad-problem-bank/
+
+The static demo uses the same eight illustrative questions, English hints and worked solutions. Filters and recommendations run in JavaScript; attempts are self-reported and persisted in localStorage on the current browser only. No live API requests, accounts or student data collection. The FastAPI backend remains a separate local prototype. Both are AI-assisted starter implementations, not evidence of independent authorship.
